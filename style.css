@@ -1,0 +1,111 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: black;
+}
+
+
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: black;
+  padding: 15px 0;
+  z-index: 1000;
+}
+
+#navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+#navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+#navbar a:hover {
+  color: orange;
+}
+
+
+#welcome-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  color: white;
+  text-align: center;
+}
+
+#welcome-section h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+#welcome-section p {
+  font-size: 1.2rem;
+}
+
+#projects {
+  padding: 100px 20px;
+  background: white;
+  text-align: center;
+}
+
+#projects h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.project-tile {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px black;
+  transition: transform 0.3s;
+}
+
+.project-tile:hover {
+  transform: scale(1.05);
+}
+
+.project-tile img {
+  width: 100%;
+  height: auto;
+}
+
+.project-tile p {
+  padding: 15px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  #welcome-section h1 {
+    font-size: 2rem;
+  }
+
+  #navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
